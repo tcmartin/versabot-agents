@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "versabot": {
+      "url": "https://www.versabot.co/api/growth/v2/mcp"
+    }
+  }
+}

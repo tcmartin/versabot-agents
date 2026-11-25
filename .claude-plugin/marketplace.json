@@ -1,0 +1,17 @@
+{
+  "name": "versabot-agents",
+  "description": "The Versabot plugin: connect your AI agent to your Versabot marketing workspace.",
+  "owner": {
+    "name": "DataStreams Solutions",
+    "email": "contact@versabot.co",
+    "url": "https://www.versabot.co"
+  },
+  "plugins": [
+    {
+      "name": "versabot",
+      "source": "./",
+      "description": "Marketing workspace for small businesses and agencies: leads, CRM, social posts, pages and reports.",
+      "category": "marketing"
+    }
+  ]
+}

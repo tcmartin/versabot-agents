@@ -1,0 +1,11 @@
+{
+  "name": "versabot",
+  "version": "1.0.0",
+  "description": "Marketing workspace for small businesses and agencies: leads, CRM, social posts, pages and reports.",
+  "mcpServers": {
+    "versabot": {
+      "httpUrl": "https://www.versabot.co/api/growth/v2/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

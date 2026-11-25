@@ -1,0 +1,13 @@
+{
+  "name": "versabot",
+  "displayName": "Versabot",
+  "version": "1.0.0",
+  "description": "Marketing workspace for small businesses and agencies: leads, CRM, social posts, pages and reports.",
+  "author": {
+    "name": "DataStreams Solutions",
+    "email": "contact@versabot.co"
+  },
+  "license": "MIT",
+  "keywords": ["marketing", "crm", "leads", "social-media", "landing-pages", "analytics", "mcp"],
+  "logo": "assets/versabot-512.png"
+}
