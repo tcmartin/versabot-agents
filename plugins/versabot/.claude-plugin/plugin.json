@@ -22,5 +22,6 @@
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.versabot.co/mcp-server",
   "privacyPolicyUrl": "https://www.versabot.co/privacy",
-  "termsOfServiceUrl": "https://www.versabot.co/terms"
+  "termsOfServiceUrl": "https://www.versabot.co/terms",
+  "supportUrl": "https://www.versabot.co/contact"
 }
