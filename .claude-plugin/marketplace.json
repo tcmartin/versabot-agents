@@ -9,8 +9,8 @@
   "plugins": [
     {
       "name": "versabot",
-      "source": "./",
-      "description": "Marketing workspace for small businesses and agencies: leads, CRM, social posts, pages and reports.",
+      "source": "./plugins/versabot",
+      "description": "Run your small-business marketing from Claude: leads and revenue by source, Facebook and Instagram post drafts, landing pages and A/B tests.",
       "category": "marketing"
     }
   ]

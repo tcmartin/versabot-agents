@@ -1,14 +1,14 @@
 {
   "name": "versabot",
   "displayName": "Versabot",
-  "version": "1.0.0",
-  "description": "Marketing workspace for small businesses and agencies: leads, CRM, social posts, pages and reports.",
+  "version": "1.1.0",
+  "description": "Run your small-business marketing from Claude: leads and revenue by source, Facebook and Instagram post drafts, landing pages and A/B tests. A person approves anything that goes out.",
   "author": {
     "name": "DataStreams Solutions",
     "email": "contact@versabot.co",
     "url": "https://www.versabot.co"
   },
-  "homepage": "https://www.versabot.co",
+  "homepage": "https://www.versabot.co/mcp-server",
   "repository": "https://github.com/tcmartin/versabot-agents",
   "license": "MIT",
   "keywords": ["marketing", "crm", "leads", "social-media", "landing-pages", "analytics", "mcp"],

@@ -27,12 +27,13 @@ If your client only accepts a fixed header and can't run OAuth, create a scoped 
 
 ## Setup
 
-### Claude (claude.ai and the desktop app)
+### Claude (claude.ai, desktop and mobile)
 
-1. Open **Settings > Connectors**.
-2. Click **Add custom connector**.
-3. Name it `Versabot` and paste `https://www.versabot.co/api/growth/v2/mcp`.
-4. Click **Connect** and sign in to Versabot.
+[Add Versabot to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Versabot&connectorUrl=https%3A%2F%2Fwww.versabot.co%2Fapi%2Fgrowth%2Fv2%2Fmcp%2Fdirectory). The link opens Claude's **Add custom connector** form with Versabot filled in. Check it, click **Add**, then **Connect** and sign in to Versabot.
+
+To do it by hand, open **Settings > Connectors**, click **Add custom connector** and paste `https://www.versabot.co/api/growth/v2/mcp/directory`. On a Team or Enterprise plan, an Owner adds it once under **Organization settings > Connectors**.
+
+From Claude, anything that posts, sends or spends waits for a person to approve it in Versabot.
 
 ### ChatGPT
 
@@ -54,7 +55,7 @@ claude mcp add --transport http versabot https://www.versabot.co/api/growth/v2/m
 
 Then run `/mcp` in a Claude Code session, pick `versabot` and sign in. You can also sign in from your shell with `claude mcp login versabot`.
 
-Or install the plugin, which adds the server and a Versabot skill. In a Claude Code session:
+Or install the plugin (in `plugins/versabot`), which adds the Claude connector URL and a Versabot skill. In a Claude Code session:
 
 ```
 /plugin marketplace add tcmartin/versabot-agents
