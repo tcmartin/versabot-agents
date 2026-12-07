@@ -1,6 +1,6 @@
 # Versabot plugin for Claude
 
-<img src="assets/versabot-512.png" alt="Versabot logo" width="96" height="96">
+<img src=".claude-plugin/icon.png" alt="Versabot logo" width="96" height="96">
 
 Run your small-business marketing from Claude. Versabot is a marketing workspace for small businesses and the agencies that serve them. With this plugin, Claude can check leads and revenue by source, see today's suggested moves, look up CRM contacts, draft Facebook Page and Instagram posts, build and edit landing pages, start A/B tests and draft client reports.
 

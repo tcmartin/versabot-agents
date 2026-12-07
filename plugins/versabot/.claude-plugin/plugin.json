@@ -1,6 +1,5 @@
 {
   "name": "versabot",
-  "displayName": "Versabot",
   "version": "1.1.0",
   "description": "Run your small-business marketing from Claude: leads and revenue by source, Facebook and Instagram post drafts, landing pages and A/B tests. A person approves anything that goes out.",
   "author": {
@@ -11,8 +10,16 @@
   "homepage": "https://www.versabot.co/mcp-server",
   "repository": "https://github.com/tcmartin/versabot-agents",
   "license": "MIT",
-  "keywords": ["marketing", "crm", "leads", "social-media", "landing-pages", "analytics", "mcp"],
-  "icon": "./assets/versabot-512.png",
+  "keywords": [
+    "marketing",
+    "crm",
+    "leads",
+    "social-media",
+    "landing-pages",
+    "analytics",
+    "mcp"
+  ],
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.versabot.co/mcp-server",
   "privacyPolicyUrl": "https://www.versabot.co/privacy",
   "termsOfServiceUrl": "https://www.versabot.co/terms"
