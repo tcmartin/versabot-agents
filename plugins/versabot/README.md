@@ -21,6 +21,13 @@ You need a Versabot account. Sign-up is free at https://www.versabot.co. When Cl
 
 Tools that delete, end or change access are marked as destructive, so Claude can ask before running them. This connection makes no phone calls, records no meetings and doesn't drive a browser.
 
+## Data handling
+
+- **What it reads and stores:** the plugin works with your Versabot account. Depending on what you ask, it reads and saves business data there, including contact and lead details such as names, email addresses and phone numbers.
+- **Where data goes:** only to Versabot, through the connector above. The skill doesn't send data to any other service.
+- **How long it's kept:** data you save through Claude stays in your Versabot account until you delete it or ask us to. To have it deleted, email contact@versabot.co or see https://www.versabot.co/support.
+- **Who it's for:** businesses. It isn't meant for anyone under 18.
+
 ## Install in Claude Code
 
 ```
