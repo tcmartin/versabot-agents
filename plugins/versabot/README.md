@@ -21,11 +21,24 @@ You need a Versabot account. Sign-up is free at https://www.versabot.co. When Cl
 
 Tools that delete, end or change access are marked as destructive, so Claude can ask before running them. This connection makes no phone calls, records no meetings and doesn't drive a browser.
 
+## Email outreach and opt-outs
+
+Versabot can send cold email campaigns and follow-up email sequences. Nothing is sent from Claude: a person approves each campaign or sequence in Versabot first. Every email follows these rules:
+
+- **Unsubscribe link and postal address.** Every email Versabot sends has an unsubscribe link and the business's postal address in the footer. Versabot won't save an email draft without a postal address.
+- **Opt-outs are honored.** When someone unsubscribes, Versabot stops every later email to them, marks them as unsubscribed in Contacts and adds them to the workspace's suppression list. No campaign or sequence in that workspace emails them again.
+- **Replies stop the follow-ups.** When someone replies, the remaining steps to that person stop, so a person reads the reply instead of an automatic follow-up being sent.
+- **Your own do-not-contact list.** You can add email addresses and whole company domains to the suppression list in Versabot.
+- **Shared protection for cold email.** Cold email goes out from Versabot's sending inboxes. Anyone who asked any Versabot workspace to stop emailing them is never emailed from those inboxes again. Sends are spaced out with daily and hourly limits per inbox, and Versabot pauses a campaign on its own when too many people opt out or too many emails bounce.
+- **Sequences go to people who signed up.** Email sequences only go to people who filled in one of your forms. They send from your own mailbox, which needs reply monitoring turned on so replies and opt-outs are honored.
+
+From Claude you can stop emails to one contact, pause a campaign or turn on the emergency stop at any time. Claude can't remove anyone from the suppression list.
+
 ## Data handling
 
 - **What it reads and stores:** the plugin works with your Versabot account. Depending on what you ask, it reads and saves business data there, including contact and lead details such as names, email addresses and phone numbers.
 - **Where data goes:** only to Versabot, through the connector above. The skill doesn't send data to any other service.
-- **How long it's kept:** data you save through Claude stays in your Versabot account until you delete it or ask us to. To have it deleted, email contact@versabot.co or see https://www.versabot.co/support.
+- **How long it's kept:** data you save through Claude stays in your Versabot account until you delete it or ask us to. To have it deleted, email contact@versabot.co or see https://www.versabot.co/contact.
 - **Who it's for:** businesses. It isn't meant for anyone under 18.
 
 ## Install in Claude Code
@@ -42,7 +55,7 @@ Then run `/mcp`, pick `versabot` and sign in.
 - Setup guide: https://www.versabot.co/mcp-server
 - Privacy policy: https://www.versabot.co/privacy
 - Terms: https://www.versabot.co/terms
-- Support: contact@versabot.co
+- Support: contact@versabot.co or https://www.versabot.co/contact
 
 ## License
 
