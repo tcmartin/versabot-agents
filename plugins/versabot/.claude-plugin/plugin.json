@@ -1,7 +1,7 @@
 {
   "name": "versabot",
-  "version": "1.1.0",
-  "description": "Run your small-business marketing from Claude: leads and revenue by source, Facebook and Instagram post drafts, landing pages and A/B tests. A person approves anything that goes out.",
+  "version": "1.2.0",
+  "description": "Run your small-business marketing from Claude: leads and revenue by source, Facebook and Instagram post drafts, landing pages and A/B tests. A person approves anything that goes out, and every email has an unsubscribe link that Versabot honors.",
   "author": {
     "name": "DataStreams Solutions",
     "email": "contact@versabot.co",
